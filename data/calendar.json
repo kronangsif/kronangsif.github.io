@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T18:04:21.940308",
+  "last_updated": "2026-11-29T00:16:48.138959",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -35,11 +35,7 @@
         "canceled": false,
         "finished": true
       },
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 0.4
-      }
+      "weather": null
     },
     {
       "date": "2026-11-28",
@@ -68,11 +64,7 @@
         "canceled": false,
         "finished": true
       },
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 1.5
-      }
+      "weather": null
     },
     {
       "date": "2026-11-28",
@@ -101,11 +93,7 @@
         "canceled": false,
         "finished": true
       },
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 1.8
-      }
+      "weather": null
     },
     {
       "date": "2027-01-17",
@@ -1322,11 +1310,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "38937",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 1.5
-      }
+      "weather": null
     },
     {
       "date": "2026-11-28",
@@ -1338,11 +1322,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "52695",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 1.8
-      }
+      "weather": null
     },
     {
       "date": "2026-11-29",
@@ -1357,7 +1337,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -0.3
+        "temp": -1.0
       }
     },
     {
@@ -1373,7 +1353,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -0.2
+        "temp": -0.9
       }
     },
     {
@@ -1389,7 +1369,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.2
+        "temp": -0.6
       }
     },
     {
@@ -1405,7 +1385,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.2
+        "temp": -0.6
       }
     },
     {
@@ -1421,7 +1401,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.6
+        "temp": -0.3
       }
     },
     {
@@ -1437,7 +1417,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.6
+        "temp": -0.3
       }
     },
     {
@@ -1453,7 +1433,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.9
+        "temp": 0.1
       }
     },
     {
@@ -1469,7 +1449,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 1.2
+        "temp": 0.4
       }
     },
     {
@@ -1485,7 +1465,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 1.2
+        "temp": 0.5
       }
     },
     {
@@ -1501,7 +1481,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 1.2
+        "temp": 0.5
       }
     },
     {
@@ -1517,7 +1497,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.8
+        "temp": 0.3
       }
     },
     {
@@ -1533,7 +1513,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.7
+        "temp": 0.1
       }
     },
     {
@@ -1549,7 +1529,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 2.8
+        "temp": 2.1
       }
     },
     {
@@ -1565,7 +1545,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 2.8
+        "temp": 2.1
       }
     },
     {
@@ -1579,9 +1559,9 @@
       "lockerooms": null,
       "team_id": "281528",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 2.8
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 2.1
       }
     },
     {
@@ -1595,9 +1575,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 2.8
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 2.2
       }
     }
   ],
