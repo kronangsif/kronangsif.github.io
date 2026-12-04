@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-03T09:57:32.832451",
+  "last_updated": "2026-12-04T07:05:43.317247",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
   ],
   "month": 12,
   "year": 2026,
-  "activity_count": 105,
+  "activity_count": 108,
   "activities": [
     {
       "date": "2026-11-28",
@@ -34,7 +34,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": true
-      }
+      },
+      "weather": null
     },
     {
       "date": "2026-11-28",
@@ -62,7 +63,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": true
-      }
+      },
+      "weather": null
     },
     {
       "date": "2026-11-28",
@@ -90,7 +92,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": true
-      }
+      },
+      "weather": null
     },
     {
       "date": "2027-01-17",
@@ -115,7 +118,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
     },
     {
       "date": "2027-01-17",
@@ -140,7 +144,34 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
+    },
+    {
+      "date": "2027-02-07",
+      "day": "07",
+      "weekday": "",
+      "time": "15:00",
+      "end_time": "",
+      "team": "Damer",
+      "team_id": "176076",
+      "type": "Match",
+      "description": "GAIS hemma",
+      "venue": "Borås Arena 2 konstgräs",
+      "calendar_venue": "",
+      "location": "Borås Arena 2 konstgräs Konstgräs",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/9614.png",
+      "referees": [],
+      "fogis_game_id": 6935888,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
     },
     {
       "date": "2027-03-06",
@@ -165,7 +196,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
     },
     {
       "date": "2027-03-07",
@@ -190,7 +222,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
     },
     {
       "date": "2027-03-13",
@@ -215,7 +248,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
     },
     {
       "date": "2027-03-14",
@@ -240,7 +274,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
     },
     {
       "date": "2027-03-20",
@@ -265,7 +300,8 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
     },
     {
       "date": "2027-03-21",
@@ -290,7 +326,60 @@
         "abandoned": false,
         "canceled": false,
         "finished": false
-      }
+      },
+      "weather": null
+    },
+    {
+      "date": "2027-04-03",
+      "day": "03",
+      "weekday": "",
+      "time": "13:00",
+      "end_time": "",
+      "team": "Herrar",
+      "team_id": "63822",
+      "type": "Match",
+      "description": "Mariestads BK A hemma",
+      "venue": "Borås Arena 2 konstgräs",
+      "calendar_venue": "",
+      "location": "Borås Arena 2 konstgräs Konstgräs",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8679.png",
+      "referees": [],
+      "fogis_game_id": 6934913,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
+    {
+      "date": "2027-04-03",
+      "day": "03",
+      "weekday": "",
+      "time": "15:00",
+      "end_time": "",
+      "team": "P2009-2010",
+      "team_id": "286936",
+      "type": "Match",
+      "description": "Mariestads BK 2010 hemma",
+      "venue": "Borås Arena 2 konstgräs",
+      "calendar_venue": "",
+      "location": "Borås Arena 2 konstgräs Konstgräs",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8679.png",
+      "referees": [],
+      "fogis_game_id": 6935674,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
     },
     {
       "date": "2026-12-01",
@@ -301,7 +390,8 @@
       "description": "Träning med p2016",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": null
     },
     {
       "date": "2026-12-01",
@@ -312,7 +402,8 @@
       "description": "Föräldramöte P.14(Obligatoriskt)",
       "location": "Cafeterian",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": null
     },
     {
       "date": "2026-12-01",
@@ -323,7 +414,8 @@
       "description": "INSTÄLLD Träning utomhus A-plan",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": null
     },
     {
       "date": "2026-12-01",
@@ -334,7 +426,8 @@
       "description": "Träning Utomhus",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "414417"
+      "team_id": "414417",
+      "weather": null
     },
     {
       "date": "2026-12-01",
@@ -345,7 +438,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-02",
@@ -356,7 +450,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "374981"
+      "team_id": "374981",
+      "weather": null
     },
     {
       "date": "2026-12-02",
@@ -367,7 +462,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": null
     },
     {
       "date": "2026-12-03",
@@ -378,7 +474,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": null
     },
     {
       "date": "2026-12-03",
@@ -389,7 +486,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": null
     },
     {
       "date": "2026-12-03",
@@ -400,7 +498,8 @@
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": null
     },
     {
       "date": "2026-12-03",
@@ -411,7 +510,8 @@
       "description": "Träning (utomhus)",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-05",
@@ -422,7 +522,12 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "38937"
+      "team_id": "38937",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 4.3
+      }
     },
     {
       "date": "2026-12-05",
@@ -433,7 +538,12 @@
       "description": "Träning Futsal",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 4.0
+      }
     },
     {
       "date": "2026-12-05",
@@ -444,7 +554,12 @@
       "description": "Träning - inomhus",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "260562"
+      "team_id": "260562",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 4.0
+      }
     },
     {
       "date": "2026-12-05",
@@ -455,7 +570,12 @@
       "description": "Lagaktivitet",
       "location": "Annan",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 2.3
+      }
     },
     {
       "date": "2026-12-06",
@@ -466,7 +586,12 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "612530"
+      "team_id": "612530",
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.8
+      }
     },
     {
       "date": "2026-12-06",
@@ -477,7 +602,12 @@
       "description": "BUA-Cup",
       "location": "Rångedalahallen",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.7
+      }
     },
     {
       "date": "2026-12-06",
@@ -488,7 +618,12 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": null
+      "team_id": null,
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.7
+      }
     },
     {
       "date": "2026-12-06",
@@ -499,7 +634,12 @@
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "481208"
+      "team_id": "481208",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.8
+      }
     },
     {
       "date": "2026-12-06",
@@ -510,7 +650,12 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "584817"
+      "team_id": "584817",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.8
+      }
     },
     {
       "date": "2026-12-06",
@@ -521,7 +666,12 @@
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.9
+      }
     },
     {
       "date": "2026-12-06",
@@ -532,7 +682,12 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "621421"
+      "team_id": "621421",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.9
+      }
     },
     {
       "date": "2026-12-06",
@@ -543,7 +698,12 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.9
+      }
     },
     {
       "date": "2026-12-06",
@@ -554,7 +714,12 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 4.0
+      }
     },
     {
       "date": "2026-12-06",
@@ -565,7 +730,12 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.9
+      }
     },
     {
       "date": "2026-12-06",
@@ -576,7 +746,12 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "520555"
+      "team_id": "520555",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.9
+      }
     },
     {
       "date": "2026-12-07",
@@ -587,7 +762,12 @@
       "description": "Träning - utomhus",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "260562"
+      "team_id": "260562",
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 4.6
+      }
     },
     {
       "date": "2026-12-07",
@@ -598,7 +778,12 @@
       "description": "Träning utomhus",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "481208"
+      "team_id": "481208",
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 4.6
+      }
     },
     {
       "date": "2026-12-07",
@@ -609,7 +794,12 @@
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "281528"
+      "team_id": "281528",
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 4.5
+      }
     },
     {
       "date": "2026-12-08",
@@ -620,7 +810,12 @@
       "description": "Träning med p2016",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": {
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -2.4
+      }
     },
     {
       "date": "2026-12-08",
@@ -631,7 +826,12 @@
       "description": "Träning utomhus A-plan",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": {
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -2.4
+      }
     },
     {
       "date": "2026-12-08",
@@ -642,7 +842,12 @@
       "description": "Träning Utomhus",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "414417"
+      "team_id": "414417",
+      "weather": {
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -2.4
+      }
     },
     {
       "date": "2026-12-08",
@@ -653,7 +858,12 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": {
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -2.8
+      }
     },
     {
       "date": "2026-12-08",
@@ -664,7 +874,12 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": {
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -2.8
+      }
     },
     {
       "date": "2026-12-09",
@@ -675,7 +890,12 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": -4.1
+      }
     },
     {
       "date": "2026-12-10",
@@ -686,7 +906,12 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": {
+        "icon": "🌦️",
+        "desc": "Regnskurar",
+        "temp": 4.3
+      }
     },
     {
       "date": "2026-12-10",
@@ -697,7 +922,12 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": {
+        "icon": "🌦️",
+        "desc": "Regnskurar",
+        "temp": 4.3
+      }
     },
     {
       "date": "2026-12-11",
@@ -708,7 +938,8 @@
       "description": "Lusseblixten 2026",
       "location": "borås hallen",
       "lockerooms": null,
-      "team_id": "38937"
+      "team_id": "38937",
+      "weather": null
     },
     {
       "date": "2026-12-11",
@@ -719,7 +950,8 @@
       "description": "Träning",
       "location": "Ryahallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -730,7 +962,8 @@
       "description": "Träning - inomhus",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "260562"
+      "team_id": "260562",
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -741,7 +974,8 @@
       "description": "Säsongsfirandet",
       "location": "Olika",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -752,7 +986,8 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "38937"
+      "team_id": "38937",
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -763,7 +998,8 @@
       "description": "Träning Futsal",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -774,7 +1010,8 @@
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "181941"
+      "team_id": "181941",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -785,7 +1022,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "612530"
+      "team_id": "612530",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -796,7 +1034,8 @@
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "481208"
+      "team_id": "481208",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -807,7 +1046,8 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "584817"
+      "team_id": "584817",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -818,7 +1058,8 @@
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -829,7 +1070,8 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "621421"
+      "team_id": "621421",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -840,7 +1082,8 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -851,7 +1094,8 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -862,7 +1106,8 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -873,7 +1118,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "520555"
+      "team_id": "520555",
+      "weather": null
     },
     {
       "date": "2026-12-14",
@@ -884,7 +1130,8 @@
       "description": "Träning - utomhus",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "260562"
+      "team_id": "260562",
+      "weather": null
     },
     {
       "date": "2026-12-14",
@@ -895,7 +1142,8 @@
       "description": "Träning utomhus",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "481208"
+      "team_id": "481208",
+      "weather": null
     },
     {
       "date": "2026-12-14",
@@ -906,7 +1154,8 @@
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "281528"
+      "team_id": "281528",
+      "weather": null
     },
     {
       "date": "2026-12-15",
@@ -917,7 +1166,8 @@
       "description": "Träning med p2016",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": null
     },
     {
       "date": "2026-12-15",
@@ -928,7 +1178,8 @@
       "description": "Träning utomhus A-plan",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": null
     },
     {
       "date": "2026-12-15",
@@ -939,7 +1190,8 @@
       "description": "Träning Utomhus",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "414417"
+      "team_id": "414417",
+      "weather": null
     },
     {
       "date": "2026-12-15",
@@ -950,7 +1202,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": null
     },
     {
       "date": "2026-12-15",
@@ -961,7 +1214,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-16",
@@ -972,7 +1226,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": null
     },
     {
       "date": "2026-12-17",
@@ -983,7 +1238,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": null
     },
     {
       "date": "2026-12-17",
@@ -994,7 +1250,8 @@
       "description": "Träning",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": null
     },
     {
       "date": "2026-12-18",
@@ -1005,7 +1262,8 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-19",
@@ -1016,7 +1274,8 @@
       "description": "Träning - inomhus",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "260562"
+      "team_id": "260562",
+      "weather": null
     },
     {
       "date": "2026-12-19",
@@ -1027,7 +1286,8 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "38937"
+      "team_id": "38937",
+      "weather": null
     },
     {
       "date": "2026-12-19",
@@ -1038,7 +1298,8 @@
       "description": "Träning Futsal",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1049,7 +1310,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "612530"
+      "team_id": "612530",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1060,7 +1322,8 @@
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "481208"
+      "team_id": "481208",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1071,7 +1334,8 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "584817"
+      "team_id": "584817",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1082,7 +1346,8 @@
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1093,7 +1358,8 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "621421"
+      "team_id": "621421",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1104,7 +1370,8 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "56158"
+      "team_id": "56158",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1115,7 +1382,8 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1126,7 +1394,8 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1137,7 +1406,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "520555"
+      "team_id": "520555",
+      "weather": null
     },
     {
       "date": "2026-12-21",
@@ -1148,7 +1418,8 @@
       "description": "Träning - utomhus",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "260562"
+      "team_id": "260562",
+      "weather": null
     },
     {
       "date": "2026-12-21",
@@ -1159,7 +1430,8 @@
       "description": "Träning utomhus",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "481208"
+      "team_id": "481208",
+      "weather": null
     },
     {
       "date": "2026-12-21",
@@ -1170,7 +1442,8 @@
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "281528"
+      "team_id": "281528",
+      "weather": null
     },
     {
       "date": "2026-12-22",
@@ -1181,7 +1454,8 @@
       "description": "Träning utomhus A-plan",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
-      "team_id": "324331"
+      "team_id": "324331",
+      "weather": null
     },
     {
       "date": "2026-12-22",
@@ -1192,7 +1466,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-26",
@@ -1203,7 +1478,8 @@
       "description": "Nyårskulan (P10/P11)",
       "location": "Lyckehallen, Kinna",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-26",
@@ -1214,7 +1490,8 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "38937"
+      "team_id": "38937",
+      "weather": null
     },
     {
       "date": "2026-12-26",
@@ -1225,7 +1502,8 @@
       "description": "Träning Futsal",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "52695"
+      "team_id": "52695",
+      "weather": null
     },
     {
       "date": "2026-12-27",
@@ -1236,7 +1514,8 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "584817"
+      "team_id": "584817",
+      "weather": null
     },
     {
       "date": "2026-12-27",
@@ -1247,7 +1526,8 @@
       "description": "Träning",
       "location": "Kristinebergskolan",
       "lockerooms": null,
-      "team_id": "621421"
+      "team_id": "621421",
+      "weather": null
     },
     {
       "date": "2026-12-27",
@@ -1258,7 +1538,8 @@
       "description": "Träning",
       "location": "Björkängshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-27",
@@ -1269,7 +1550,8 @@
       "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
-      "team_id": "324307"
+      "team_id": "324307",
+      "weather": null
     },
     {
       "date": "2026-12-27",
@@ -1280,7 +1562,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "520555"
+      "team_id": "520555",
+      "weather": null
     },
     {
       "date": "2026-12-28",
@@ -1291,7 +1574,8 @@
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "281528"
+      "team_id": "281528",
+      "weather": null
     },
     {
       "date": "2026-12-29",
@@ -1302,7 +1586,8 @@
       "description": "Nyårskulan (P08)",
       "location": "Lyckehallen, Kinna",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-29",
@@ -1313,7 +1598,8 @@
       "description": "Träning",
       "location": "Kristinebergshallen",
       "lockerooms": null,
-      "team_id": "224798"
+      "team_id": "224798",
+      "weather": null
     },
     {
       "date": "2026-12-31",
@@ -1324,7 +1610,8 @@
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "181941"
+      "team_id": "181941",
+      "weather": null
     }
   ],
   "standings": [
