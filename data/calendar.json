@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T23:40:29.375765",
+  "last_updated": "2026-12-05T06:46:25.875497",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -542,7 +542,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.7
+        "temp": 3.9
       }
     },
     {
@@ -558,7 +558,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.7
+        "temp": 3.9
       }
     },
     {
@@ -574,7 +574,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 2.2
+        "temp": 2.4
       }
     },
     {
@@ -590,7 +590,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.0
+        "temp": 4.1
       }
     },
     {
@@ -606,7 +606,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.2
+        "temp": 4.4
       }
     },
     {
@@ -622,7 +622,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.2
+        "temp": 4.4
       }
     },
     {
@@ -638,7 +638,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.4
+        "temp": 4.5
       }
     },
     {
@@ -654,7 +654,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.4
+        "temp": 4.5
       }
     },
     {
@@ -670,7 +670,7 @@
       "weather": {
         "icon": "⛅",
         "desc": "Delvis molnigt",
-        "temp": 4.4
+        "temp": 4.8
       }
     },
     {
@@ -686,7 +686,7 @@
       "weather": {
         "icon": "⛅",
         "desc": "Delvis molnigt",
-        "temp": 4.4
+        "temp": 4.8
       }
     },
     {
@@ -700,9 +700,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.3
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": 4.8
       }
     },
     {
@@ -716,9 +716,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.3
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": 4.8
       }
     },
     {
@@ -732,9 +732,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": 4.1
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": 4.6
       }
     },
     {
@@ -748,9 +748,9 @@
       "lockerooms": null,
       "team_id": "520555",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": 4.1
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": 4.6
       }
     },
     {
@@ -766,7 +766,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.9
+        "temp": 4.3
       }
     },
     {
@@ -782,7 +782,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.9
+        "temp": 4.3
       }
     },
     {
@@ -812,9 +812,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": -2.8
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.1
       }
     },
     {
@@ -828,9 +828,9 @@
       "lockerooms": null,
       "team_id": "324331",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": -2.8
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.1
       }
     },
     {
@@ -844,9 +844,9 @@
       "lockerooms": null,
       "team_id": "414417",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": -2.8
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.1
       }
     },
     {
@@ -860,9 +860,9 @@
       "lockerooms": null,
       "team_id": "52695",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -2.5
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -3.4
       }
     },
     {
@@ -876,9 +876,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -2.5
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -3.4
       }
     },
     {
@@ -892,9 +892,9 @@
       "lockerooms": null,
       "team_id": "324307",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -1.0
+        "icon": "❄️",
+        "desc": "Snö",
+        "temp": -0.9
       }
     },
     {
@@ -908,8 +908,8 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
+        "icon": "☀️",
+        "desc": "Klar himmel",
         "temp": -3.0
       }
     },
@@ -924,8 +924,8 @@
       "lockerooms": null,
       "team_id": "324307",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
+        "icon": "☀️",
+        "desc": "Klar himmel",
         "temp": -3.0
       }
     },
