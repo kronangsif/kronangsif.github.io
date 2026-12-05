@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-05T16:11:19.232185",
+  "last_updated": "2026-12-05T22:57:03.593969",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
   ],
   "month": 12,
   "year": 2026,
-  "activity_count": 108,
+  "activity_count": 106,
   "activities": [
     {
       "date": "2026-11-28",
@@ -814,7 +814,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -2.8
+        "temp": -2.3
       }
     },
     {
@@ -830,7 +830,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -2.8
+        "temp": -2.3
       }
     },
     {
@@ -846,7 +846,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -2.8
+        "temp": -2.3
       }
     },
     {
@@ -862,7 +862,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -2.7
+        "temp": -3.0
       }
     },
     {
@@ -878,7 +878,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -2.7
+        "temp": -3.0
       }
     },
     {
@@ -892,9 +892,9 @@
       "lockerooms": null,
       "team_id": "324307",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 2.3
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 2.5
       }
     },
     {
@@ -908,9 +908,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -0.1
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -1.8
       }
     },
     {
@@ -924,9 +924,9 @@
       "lockerooms": null,
       "team_id": "324307",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -0.1
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -1.8
       }
     },
     {
@@ -940,9 +940,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "🌤️",
-        "desc": "Mestadels klart",
-        "temp": -0.7
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -3.5
       }
     },
     {
@@ -956,9 +956,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☀️",
-        "desc": "Klar himmel",
-        "temp": -1.5
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -3.6
       }
     },
     {
@@ -1359,18 +1359,6 @@
     },
     {
       "date": "2026-12-20",
-      "time": "11:00",
-      "end_time": "12:00",
-      "team": "Fotbollsskolan födda 2021",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kristinebergskolan",
-      "lockerooms": null,
-      "team_id": "621421",
-      "weather": null
-    },
-    {
-      "date": "2026-12-20",
       "time": "12:30",
       "end_time": "14:00",
       "team": "P2015",
@@ -1523,18 +1511,6 @@
       "location": "Kristinebergskolan",
       "lockerooms": null,
       "team_id": "584817",
-      "weather": null
-    },
-    {
-      "date": "2026-12-27",
-      "time": "11:00",
-      "end_time": "12:00",
-      "team": "Fotbollsskolan födda 2021",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kristinebergskolan",
-      "lockerooms": null,
-      "team_id": "621421",
       "weather": null
     },
     {
