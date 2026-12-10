@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T16:07:04.188056",
+  "last_updated": "2026-12-10T06:36:52.682550",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -712,11 +712,7 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "324307",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 0.5
-      }
+      "weather": null
     },
     {
       "date": "2026-12-10",
@@ -731,7 +727,7 @@
       "weather": {
         "icon": "☀️",
         "desc": "Klar himmel",
-        "temp": -1.9
+        "temp": -1.6
       }
     },
     {
@@ -747,7 +743,7 @@
       "weather": {
         "icon": "☀️",
         "desc": "Klar himmel",
-        "temp": -1.9
+        "temp": -1.6
       }
     },
     {
@@ -763,7 +759,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -0.0
+        "temp": -0.2
       }
     },
     {
@@ -779,7 +775,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -0.0
+        "temp": -0.2
       }
     },
     {
@@ -793,9 +789,9 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -3.1
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -4.5
       }
     },
     {
@@ -809,9 +805,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -2.9
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.5
       }
     },
     {
@@ -825,9 +821,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -2.8
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -2.9
       }
     },
     {
@@ -841,8 +837,8 @@
       "lockerooms": null,
       "team_id": "52695",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
+        "icon": "☀️",
+        "desc": "Klar himmel",
         "temp": -3.0
       }
     },
@@ -859,7 +855,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -3.7
+        "temp": -4.2
       }
     },
     {
@@ -875,7 +871,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -5.0
+        "temp": -5.7
       }
     },
     {
@@ -891,7 +887,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -5.0
+        "temp": -5.3
       }
     },
     {
@@ -907,7 +903,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -5.0
+        "temp": -5.3
       }
     },
     {
@@ -987,7 +983,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -3.8
+        "temp": -4.1
       }
     },
     {
@@ -1003,7 +999,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -3.8
+        "temp": -4.1
       }
     },
     {
@@ -1019,7 +1015,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -1.5
+        "temp": -4.2
       }
     },
     {
@@ -1035,7 +1031,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -1.5
+        "temp": -4.2
       }
     },
     {
@@ -1051,7 +1047,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -1.8
+        "temp": -5.3
       }
     },
     {
@@ -1067,7 +1063,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.0
+        "temp": 1.7
       }
     },
     {
@@ -1083,7 +1079,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.0
+        "temp": 1.7
       }
     },
     {
@@ -1099,7 +1095,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.0
+        "temp": 1.7
       }
     },
     {
@@ -1115,7 +1111,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.7
+        "temp": 2.5
       }
     },
     {
@@ -1128,7 +1124,11 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "324307",
-      "weather": null
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Regn",
+        "temp": 6.1
+      }
     },
     {
       "date": "2026-12-17",
