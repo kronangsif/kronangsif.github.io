@@ -1,13 +1,39 @@
 {
-  "last_updated": "2026-12-10T06:36:52.682550",
+  "last_updated": "2026-12-10T23:50:15.749243",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
   ],
   "month": 12,
   "year": 2026,
-  "activity_count": 101,
+  "activity_count": 104,
   "activities": [
+    {
+      "date": "2027-01-17",
+      "day": "17",
+      "weekday": "",
+      "time": "10:20",
+      "end_time": "",
+      "team": "Kronängs IF",
+      "team_id": "364396",
+      "type": "Match",
+      "description": "Deportivo Götene CF borta",
+      "venue": "Åse-Vistehallen, Grästorp",
+      "calendar_venue": "",
+      "location": "Åse-Vistehallen, Grästorp Sportgolv",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/12968.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "referees": [],
+      "fogis_game_id": 6931418,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
     {
       "date": "2027-01-17",
       "day": "17",
@@ -724,11 +750,7 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "56158",
-      "weather": {
-        "icon": "☀️",
-        "desc": "Klar himmel",
-        "temp": -1.6
-      }
+      "weather": null
     },
     {
       "date": "2026-12-10",
@@ -740,11 +762,7 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "324307",
-      "weather": {
-        "icon": "☀️",
-        "desc": "Klar himmel",
-        "temp": -1.6
-      }
+      "weather": null
     },
     {
       "date": "2026-12-11",
@@ -757,9 +775,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -0.2
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -0.7
       }
     },
     {
@@ -768,14 +786,14 @@
       "end_time": "19:00",
       "team": "P2009-2010",
       "type": "Träning",
-      "description": "Träning",
+      "description": "Löpträning (i Ryahallen)",
       "location": "Ryahallen",
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -0.2
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -0.7
       }
     },
     {
@@ -789,9 +807,25 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "🌤️",
-        "desc": "Mestadels klart",
-        "temp": -4.5
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -4.8
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:00",
+      "end_time": "12:00",
+      "team": "P2009-2010",
+      "type": "Övrigt",
+      "description": "Transport - säsongsfirandet",
+      "location": "Kronäng Arena",
+      "lockerooms": null,
+      "team_id": "224798",
+      "weather": {
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -4.0
       }
     },
     {
@@ -805,9 +839,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "🌤️",
-        "desc": "Mestadels klart",
-        "temp": -3.5
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -4.0
       }
     },
     {
@@ -821,9 +855,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "☀️",
-        "desc": "Klar himmel",
-        "temp": -2.9
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.3
       }
     },
     {
@@ -837,9 +871,9 @@
       "lockerooms": null,
       "team_id": "52695",
       "weather": {
-        "icon": "☀️",
-        "desc": "Klar himmel",
-        "temp": -3.0
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -2.9
       }
     },
     {
@@ -853,9 +887,9 @@
       "lockerooms": null,
       "team_id": "181941",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -4.2
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.2
       }
     },
     {
@@ -871,7 +905,23 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -5.7
+        "temp": -6.6
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "time": "09:00",
+      "end_time": "10:00",
+      "team": "Fotbollsskolan födda 2019",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Fredriksborgshallen",
+      "lockerooms": null,
+      "team_id": null,
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": -6.7
       }
     },
     {
@@ -887,7 +937,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -5.3
+        "temp": -6.2
       }
     },
     {
@@ -903,7 +953,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -5.3
+        "temp": -6.2
       }
     },
     {
@@ -919,7 +969,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -4.7
+        "temp": -5.6
       }
     },
     {
@@ -935,7 +985,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -4.7
+        "temp": -5.6
       }
     },
     {
@@ -951,7 +1001,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -4.3
+        "temp": -5.3
       }
     },
     {
@@ -967,7 +1017,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -4.0
+        "temp": -5.0
       }
     },
     {
@@ -983,7 +1033,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -4.1
+        "temp": -5.0
       }
     },
     {
@@ -999,7 +1049,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -4.1
+        "temp": -5.0
       }
     },
     {
@@ -1013,9 +1063,9 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -4.2
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -3.9
       }
     },
     {
@@ -1029,9 +1079,9 @@
       "lockerooms": null,
       "team_id": "481208",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -4.2
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -3.9
       }
     },
     {
@@ -1047,7 +1097,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -5.3
+        "temp": -4.5
       }
     },
     {
@@ -1061,9 +1111,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 1.7
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.0
       }
     },
     {
@@ -1077,9 +1127,9 @@
       "lockerooms": null,
       "team_id": "324331",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 1.7
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.0
       }
     },
     {
@@ -1093,9 +1143,9 @@
       "lockerooms": null,
       "team_id": "414417",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 1.7
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.0
       }
     },
     {
@@ -1109,9 +1159,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 2.5
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.2
       }
     },
     {
@@ -1126,8 +1176,8 @@
       "team_id": "324307",
       "weather": {
         "icon": "🌧️",
-        "desc": "Regn",
-        "temp": 6.1
+        "desc": "Dis",
+        "temp": 5.9
       }
     },
     {
@@ -1140,7 +1190,11 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "56158",
-      "weather": null
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.3
+      }
     },
     {
       "date": "2026-12-17",
@@ -1152,7 +1206,11 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "181941",
-      "weather": null
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.3
+      }
     },
     {
       "date": "2026-12-17",
@@ -1164,7 +1222,11 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "324307",
-      "weather": null
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.3
+      }
     },
     {
       "date": "2026-12-18",
