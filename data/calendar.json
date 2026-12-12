@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-12T07:28:29.209591",
+  "last_updated": "2026-12-12T23:49:39.744842",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
   ],
   "month": 12,
   "year": 2026,
-  "activity_count": 104,
+  "activity_count": 101,
   "activities": [
     {
       "date": "2027-01-17",
@@ -798,11 +798,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "260562",
-      "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": -4.3
-      }
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -814,11 +810,7 @@
       "location": "Kronäng Arena",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": {
-        "icon": "🌤️",
-        "desc": "Mestadels klart",
-        "temp": -3.7
-      }
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -830,11 +822,7 @@
       "location": "Olika",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": {
-        "icon": "🌤️",
-        "desc": "Mestadels klart",
-        "temp": -3.7
-      }
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -846,11 +834,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "38937",
-      "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": -3.2
-      }
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -862,11 +846,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "52695",
-      "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": -3.0
-      }
+      "weather": null
     },
     {
       "date": "2026-12-12",
@@ -878,27 +858,7 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "181941",
-      "weather": {
-        "icon": "☀️",
-        "desc": "Klar himmel",
-        "temp": -3.3
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "time": "08:45",
-      "end_time": "10:00",
-      "team": "Fotbollsskolan flickor födda 2018",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kristinebergshallen",
-      "lockerooms": null,
-      "team_id": "612530",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -6.7
-      }
+      "weather": null
     },
     {
       "date": "2026-12-13",
@@ -913,7 +873,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -6.5
+        "temp": -6.9
       }
     },
     {
@@ -929,7 +889,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -6.1
+        "temp": -6.2
       }
     },
     {
@@ -945,7 +905,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": -6.1
+        "temp": -6.2
       }
     },
     {
@@ -959,9 +919,9 @@
       "lockerooms": null,
       "team_id": "324331",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -5.0
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -5.4
       }
     },
     {
@@ -975,9 +935,9 @@
       "lockerooms": null,
       "team_id": "621421",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -5.0
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -5.4
       }
     },
     {
@@ -991,9 +951,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -4.0
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -4.6
       }
     },
     {
@@ -1007,9 +967,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -3.4
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.9
       }
     },
     {
@@ -1023,25 +983,9 @@
       "lockerooms": null,
       "team_id": "324307",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -3.2
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "time": "14:00",
-      "end_time": "15:30",
-      "team": "Fotbollsskolan pojkar födda 2018",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kristinebergshallen",
-      "lockerooms": null,
-      "team_id": "520555",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -3.2
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -3.7
       }
     },
     {
@@ -1055,9 +999,9 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "🌤️",
-        "desc": "Mestadels klart",
-        "temp": -5.3
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -3.3
       }
     },
     {
@@ -1071,9 +1015,9 @@
       "lockerooms": null,
       "team_id": "481208",
       "weather": {
-        "icon": "🌤️",
-        "desc": "Mestadels klart",
-        "temp": -5.3
+        "icon": "☀️",
+        "desc": "Klar himmel",
+        "temp": -3.3
       }
     },
     {
@@ -1087,9 +1031,9 @@
       "lockerooms": null,
       "team_id": "281528",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -5.6
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": -3.9
       }
     },
     {
@@ -1105,7 +1049,7 @@
       "weather": {
         "icon": "🌫️",
         "desc": "Dimma",
-        "temp": 5.5
+        "temp": 3.8
       }
     },
     {
@@ -1121,7 +1065,7 @@
       "weather": {
         "icon": "🌫️",
         "desc": "Dimma",
-        "temp": 5.5
+        "temp": 3.8
       }
     },
     {
@@ -1137,7 +1081,7 @@
       "weather": {
         "icon": "🌫️",
         "desc": "Dimma",
-        "temp": 5.5
+        "temp": 3.8
       }
     },
     {
@@ -1153,7 +1097,7 @@
       "weather": {
         "icon": "🌫️",
         "desc": "Dimma",
-        "temp": 5.0
+        "temp": 3.9
       }
     },
     {
@@ -1169,7 +1113,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 6.1
+        "temp": 5.8
       }
     },
     {
@@ -1183,9 +1127,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 4.1
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.4
       }
     },
     {
@@ -1199,9 +1143,9 @@
       "lockerooms": null,
       "team_id": "181941",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 4.1
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.4
       }
     },
     {
@@ -1215,9 +1159,9 @@
       "lockerooms": null,
       "team_id": "324307",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 4.1
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.4
       }
     },
     {
@@ -1231,9 +1175,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 1.8
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 2.7
       }
     },
     {
@@ -1246,7 +1190,11 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "260562",
-      "weather": null
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.2
+      }
     },
     {
       "date": "2026-12-19",
@@ -1258,7 +1206,11 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "38937",
-      "weather": null
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.3
+      }
     },
     {
       "date": "2026-12-19",
@@ -1270,7 +1222,11 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "52695",
-      "weather": null
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.3
+      }
     },
     {
       "date": "2026-12-20",
@@ -1474,18 +1430,6 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": null
-    },
-    {
-      "date": "2026-12-27",
-      "time": "14:00",
-      "end_time": "15:30",
-      "team": "Fotbollsskolan pojkar födda 2018",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kristinebergshallen",
-      "lockerooms": null,
-      "team_id": "520555",
       "weather": null
     },
     {
