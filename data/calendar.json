@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T07:54:29.520871",
+  "last_updated": "2026-12-16T18:44:20.063070",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -171,6 +171,32 @@
       "weather": null
     },
     {
+      "date": "2027-03-12",
+      "day": "12",
+      "weekday": "",
+      "time": "19:00",
+      "end_time": "",
+      "team": "Damer",
+      "team_id": "176076",
+      "type": "Match",
+      "description": "IFK Örby borta",
+      "venue": "Örby IP B",
+      "calendar_venue": "",
+      "location": "Örby IP B Konstgräs",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/10940.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "referees": [],
+      "fogis_game_id": 6935551,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
+    {
       "date": "2027-03-13",
       "day": "13",
       "weekday": "",
@@ -188,32 +214,6 @@
       "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
       "referees": [],
       "fogis_game_id": 6935503,
-      "fogis_status": {
-        "postponed": false,
-        "abandoned": false,
-        "canceled": false,
-        "finished": false
-      },
-      "weather": null
-    },
-    {
-      "date": "2027-03-14",
-      "day": "14",
-      "weekday": "",
-      "time": "00:00",
-      "end_time": "",
-      "team": "Damer",
-      "team_id": "176076",
-      "type": "Match",
-      "description": "IFK Örby borta",
-      "venue": "Örby IP B",
-      "calendar_venue": "",
-      "location": "Örby IP B Konstgräs",
-      "lockerooms": null,
-      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/10940.png",
-      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
-      "referees": [],
-      "fogis_game_id": 6935551,
       "fogis_status": {
         "postponed": false,
         "abandoned": false,
@@ -1023,7 +1023,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 7.4
+        "temp": 7.2
       }
     },
     {
@@ -1039,7 +1039,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.4
+        "temp": 4.2
       }
     },
     {
@@ -1055,7 +1055,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.4
+        "temp": 4.2
       }
     },
     {
@@ -1071,7 +1071,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.4
+        "temp": 4.2
       }
     },
     {
@@ -1087,7 +1087,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.2
+        "temp": 4.1
       }
     },
     {
@@ -1103,7 +1103,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 1.6
+        "temp": 3.2
       }
     },
     {
@@ -1117,9 +1117,9 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 1.9
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 2.1
       }
     },
     {
@@ -1133,9 +1133,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 1.7
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 2.8
       }
     },
     {
@@ -1149,9 +1149,9 @@
       "lockerooms": null,
       "team_id": "52695",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 1.7
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 2.9
       }
     },
     {
@@ -1165,9 +1165,9 @@
       "lockerooms": null,
       "team_id": "612530",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 2.5
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.2
       }
     },
     {
@@ -1181,9 +1181,9 @@
       "lockerooms": null,
       "team_id": "481208",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 2.7
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.2
       }
     },
     {
@@ -1197,9 +1197,9 @@
       "lockerooms": null,
       "team_id": "584817",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 2.7
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.2
       }
     },
     {
@@ -1215,7 +1215,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 2.9
+        "temp": 3.2
       }
     },
     {
@@ -1245,8 +1245,8 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
+        "icon": "🌫️",
+        "desc": "Dimma",
         "temp": 3.3
       }
     },
@@ -1261,9 +1261,9 @@
       "lockerooms": null,
       "team_id": "324307",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.2
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.3
       }
     },
     {
@@ -1277,25 +1277,25 @@
       "lockerooms": null,
       "team_id": "520555",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.2
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.3
       }
     },
     {
       "date": "2026-12-21",
       "time": "17:30",
-      "end_time": "19:00",
+      "end_time": "21:00",
       "team": "P2011",
       "type": "Träning",
-      "description": "Träning - utomhus",
+      "description": "Träning - utomhus med avslutning",
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 3.3
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.2
       }
     },
     {
@@ -1309,9 +1309,9 @@
       "lockerooms": null,
       "team_id": "281528",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 3.3
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 3.1
       }
     },
     {
@@ -1327,7 +1327,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 2.3
+        "temp": 2.7
       }
     },
     {
