@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T16:42:22.937249",
+  "last_updated": "2026-12-18T20:58:50.414385",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1099,7 +1099,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.1
+        "temp": 4.3
       }
     },
     {
@@ -1115,7 +1115,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.4
+        "temp": 4.5
       }
     },
     {
@@ -1131,7 +1131,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.4
+        "temp": 4.5
       }
     },
     {
@@ -1147,7 +1147,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.4
+        "temp": 3.5
       }
     },
     {
@@ -1243,7 +1243,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.6
+        "temp": 3.5
       }
     },
     {
@@ -1259,7 +1259,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.6
+        "temp": 3.5
       }
     },
     {
@@ -1275,7 +1275,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.6
+        "temp": 3.5
       }
     },
     {
@@ -1289,9 +1289,9 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 3.8
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 4.5
       }
     },
     {
@@ -1305,9 +1305,9 @@
       "lockerooms": null,
       "team_id": "281528",
       "weather": {
-        "icon": "🌫️",
-        "desc": "Dimma",
-        "temp": 3.7
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 4.5
       }
     },
     {
@@ -1321,8 +1321,8 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
+        "icon": "🌫️",
+        "desc": "Dimma",
         "temp": 3.2
       }
     },
