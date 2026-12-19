@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T20:58:50.414385",
+  "last_updated": "2026-12-19T00:18:07.740895",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1080,11 +1080,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.0
-      }
+      "weather": null
     },
     {
       "date": "2026-12-19",
@@ -1099,7 +1095,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.3
+        "temp": 4.6
       }
     },
     {
@@ -1115,7 +1111,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.5
+        "temp": 4.7
       }
     },
     {
@@ -1131,7 +1127,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.5
+        "temp": 4.7
       }
     },
     {
@@ -1145,9 +1141,9 @@
       "lockerooms": null,
       "team_id": "612530",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.5
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.6
       }
     },
     {
@@ -1161,9 +1157,9 @@
       "lockerooms": null,
       "team_id": null,
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.4
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.6
       }
     },
     {
@@ -1177,9 +1173,9 @@
       "lockerooms": null,
       "team_id": "481208",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 3.5
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.6
       }
     },
     {
@@ -1193,9 +1189,9 @@
       "lockerooms": null,
       "team_id": "584817",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 3.5
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.6
       }
     },
     {
@@ -1209,8 +1205,8 @@
       "lockerooms": null,
       "team_id": "324331",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
+        "icon": "☁️",
+        "desc": "Molnigt",
         "temp": 3.6
       }
     },
@@ -1225,8 +1221,8 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
+        "icon": "☁️",
+        "desc": "Molnigt",
         "temp": 3.6
       }
     },
@@ -1243,7 +1239,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.5
+        "temp": 3.7
       }
     },
     {
@@ -1259,7 +1255,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.5
+        "temp": 3.8
       }
     },
     {
@@ -1275,7 +1271,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.5
+        "temp": 3.8
       }
     },
     {
