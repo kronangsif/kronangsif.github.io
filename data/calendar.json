@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T20:05:58.636522",
+  "last_updated": "2026-12-19T23:46:22.203606",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1092,11 +1092,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "260562",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 5.3
-      }
+      "weather": null
     },
     {
       "date": "2026-12-19",
@@ -1108,11 +1104,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "38937",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 5.4
-      }
+      "weather": null
     },
     {
       "date": "2026-12-19",
@@ -1124,11 +1116,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "52695",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 5.4
-      }
+      "weather": null
     },
     {
       "date": "2026-12-20",
@@ -1141,9 +1129,9 @@
       "lockerooms": null,
       "team_id": "612530",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 4.1
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.8
       }
     },
     {
@@ -1157,9 +1145,9 @@
       "lockerooms": null,
       "team_id": null,
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.1
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.8
       }
     },
     {
@@ -1173,9 +1161,9 @@
       "lockerooms": null,
       "team_id": "481208",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.1
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.8
       }
     },
     {
@@ -1189,9 +1177,9 @@
       "lockerooms": null,
       "team_id": "584817",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.1
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.8
       }
     },
     {
@@ -1207,7 +1195,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 4.2
+        "temp": 3.9
       }
     },
     {
@@ -1221,9 +1209,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.3
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 4.0
       }
     },
     {
@@ -1239,7 +1227,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.3
+        "temp": 4.1
       }
     },
     {
@@ -1255,7 +1243,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.3
+        "temp": 4.1
       }
     },
     {
@@ -1271,7 +1259,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.3
+        "temp": 4.1
       }
     },
     {
@@ -1287,7 +1275,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.6
+        "temp": 3.3
       }
     },
     {
@@ -1303,7 +1291,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.6
+        "temp": 3.2
       }
     },
     {
@@ -1332,7 +1320,11 @@
       "location": "Lyckehallen, Kinna",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": null
+      "weather": {
+        "icon": "🌦️",
+        "desc": "Regnskurar",
+        "temp": 7.5
+      }
     },
     {
       "date": "2026-12-26",
@@ -1344,7 +1336,11 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "38937",
-      "weather": null
+      "weather": {
+        "icon": "🌦️",
+        "desc": "Regnskurar",
+        "temp": 6.8
+      }
     },
     {
       "date": "2026-12-26",
@@ -1356,7 +1352,11 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "52695",
-      "weather": null
+      "weather": {
+        "icon": "🌦️",
+        "desc": "Regnskurar",
+        "temp": 6.6
+      }
     },
     {
       "date": "2026-12-27",
