@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T23:46:22.203606",
+  "last_updated": "2026-12-20T04:12:29.524464",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1131,7 +1131,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.8
+        "temp": 3.6
       }
     },
     {
@@ -1147,7 +1147,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.8
+        "temp": 3.5
       }
     },
     {
@@ -1163,7 +1163,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.8
+        "temp": 3.7
       }
     },
     {
@@ -1179,7 +1179,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.8
+        "temp": 3.7
       }
     },
     {
@@ -1193,9 +1193,9 @@
       "lockerooms": null,
       "team_id": "324331",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 3.9
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.8
       }
     },
     {
@@ -1209,9 +1209,9 @@
       "lockerooms": null,
       "team_id": "56158",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 4.0
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 3.9
       }
     },
     {
@@ -1227,7 +1227,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.1
+        "temp": 4.0
       }
     },
     {
@@ -1243,7 +1243,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.1
+        "temp": 4.0
       }
     },
     {
@@ -1259,7 +1259,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 4.1
+        "temp": 4.0
       }
     },
     {
@@ -1275,7 +1275,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.3
+        "temp": 2.8
       }
     },
     {
@@ -1291,7 +1291,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.2
+        "temp": 2.8
       }
     },
     {
@@ -1307,7 +1307,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.4
+        "temp": 3.2
       }
     },
     {
