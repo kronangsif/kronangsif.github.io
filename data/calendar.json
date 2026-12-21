@@ -1,39 +1,13 @@
 {
-  "last_updated": "2026-12-21T04:42:42.633946",
+  "last_updated": "2026-12-21T12:44:40.276523",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
   ],
   "month": 12,
   "year": 2026,
-  "activity_count": 98,
+  "activity_count": 99,
   "activities": [
-    {
-      "date": "2027-01-17",
-      "day": "17",
-      "weekday": "",
-      "time": "10:20",
-      "end_time": "",
-      "team": "Kronängs IF",
-      "team_id": "364396",
-      "type": "Match",
-      "description": "Deportivo Götene CF borta",
-      "venue": "Åse-Vistehallen, Grästorp",
-      "calendar_venue": "",
-      "location": "Åse-Vistehallen, Grästorp Sportgolv",
-      "lockerooms": null,
-      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/12968.png",
-      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
-      "referees": [],
-      "fogis_game_id": 6931418,
-      "fogis_status": {
-        "postponed": false,
-        "abandoned": false,
-        "canceled": false,
-        "finished": false
-      },
-      "weather": null
-    },
     {
       "date": "2027-01-17",
       "day": "17",
@@ -55,6 +29,32 @@
         "Bengt Gustafsson"
       ],
       "fogis_game_id": 6920817,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
+    {
+      "date": "2027-01-17",
+      "day": "17",
+      "weekday": "",
+      "time": "10:20",
+      "end_time": "",
+      "team": "Kronängs IF",
+      "team_id": "364396",
+      "type": "Match",
+      "description": "Deportivo Götene CF borta",
+      "venue": "Åse-Vistehallen, Grästorp",
+      "calendar_venue": "",
+      "location": "Åse-Vistehallen, Grästorp Sportgolv",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/12968.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "referees": [],
+      "fogis_game_id": 6931418,
       "fogis_status": {
         "postponed": false,
         "abandoned": false,
@@ -110,6 +110,58 @@
       "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/9614.png",
       "referees": [],
       "fogis_game_id": 6935888,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
+    {
+      "date": "2027-02-13",
+      "day": "13",
+      "weekday": "",
+      "time": "12:15",
+      "end_time": "",
+      "team": "Damer",
+      "team_id": "176076",
+      "type": "Match",
+      "description": "IK Virgo (D3D) borta",
+      "venue": "Guldheden Södra 1 Konstgräs",
+      "calendar_venue": "",
+      "location": "Guldheden Södra 1 Konstgräs Konstgräs",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/7959.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "referees": [],
+      "fogis_game_id": 6952646,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
+    {
+      "date": "2027-02-28",
+      "day": "28",
+      "weekday": "",
+      "time": "15:15",
+      "end_time": "",
+      "team": "Damer",
+      "team_id": "176076",
+      "type": "Match",
+      "description": "Landvetter IF 2003 U lag hemma",
+      "venue": "Borås Arena 2 konstgräs",
+      "calendar_venue": "",
+      "location": "Borås Arena 2 konstgräs Konstgräs",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/6789.png",
+      "referees": [],
+      "fogis_game_id": 6952523,
       "fogis_status": {
         "postponed": false,
         "abandoned": false,
@@ -1227,7 +1279,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.1
+        "temp": 3.3
       }
     },
     {
@@ -1243,13 +1295,13 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.1
+        "temp": 3.2
       }
     },
     {
       "date": "2026-12-22",
       "time": "19:00",
-      "end_time": "20:45",
+      "end_time": "21:15",
       "team": "P2009-2010",
       "type": "Träning",
       "description": "Träning",
@@ -1259,12 +1311,12 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 2.9
+        "temp": 2.6
       }
     },
     {
       "date": "2026-12-26",
-      "time": "08:00",
+      "time": "09:30",
       "end_time": "17:00",
       "team": "P2009-2010",
       "type": "Övrigt",
@@ -1275,7 +1327,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 7.3
+        "temp": 8.0
       }
     },
     {
@@ -1289,9 +1341,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Regn",
-        "temp": 5.5
+        "icon": "🌦️",
+        "desc": "Regnskurar",
+        "temp": 7.7
       }
     },
     {
@@ -1305,25 +1357,9 @@
       "lockerooms": null,
       "team_id": "52695",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Regn",
-        "temp": 5.0
-      }
-    },
-    {
-      "date": "2026-12-27",
-      "time": "10:00",
-      "end_time": "11:00",
-      "team": "Fotbollsskolan födda 2020",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kristinebergskolan",
-      "lockerooms": null,
-      "team_id": "584817",
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 3.4
+        "icon": "🌦️",
+        "desc": "Regnskurar",
+        "temp": 7.4
       }
     },
     {
@@ -1339,7 +1375,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 4.6
+        "temp": 4.0
       }
     },
     {
