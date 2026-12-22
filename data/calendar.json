@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T03:07:32.176001",
+  "last_updated": "2026-12-22T11:09:00.703468",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -134,7 +134,9 @@
       "lockerooms": null,
       "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/7959.png",
       "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
-      "referees": [],
+      "referees": [
+        "Emal Heidarzai"
+      ],
       "fogis_game_id": 6952646,
       "fogis_status": {
         "postponed": false,
@@ -1303,7 +1305,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 2.5
+        "temp": 3.0
       }
     },
     {
@@ -1319,7 +1321,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 8.0
+        "temp": 7.2
       }
     },
     {
@@ -1335,7 +1337,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 8.1
+        "temp": 7.7
       }
     },
     {
@@ -1351,7 +1353,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 8.0
+        "temp": 7.8
       }
     },
     {
@@ -1365,9 +1367,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 5.6
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 5.7
       }
     },
     {
@@ -1383,7 +1385,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 6.3
+        "temp": 7.3
       }
     },
     {
