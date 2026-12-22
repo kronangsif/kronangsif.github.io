@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:56:24.550498",
+  "last_updated": "2026-12-22T23:44:28.136097",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1302,11 +1302,7 @@
       "location": "Kristinebergshallen",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.1
-      }
+      "weather": null
     },
     {
       "date": "2026-12-26",
@@ -1319,9 +1315,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 7.5
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": 7.7
       }
     },
     {
@@ -1353,7 +1349,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 7.7
+        "temp": 7.6
       }
     },
     {
@@ -1382,7 +1378,11 @@
       "location": "Lyckehallen, Kinna",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": null
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 3.2
+      }
     },
     {
       "date": "2026-12-29",
@@ -1394,7 +1394,11 @@
       "location": "Kristinebergshallen",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": null
+      "weather": {
+        "icon": "🌨️",
+        "desc": "Snöbyar",
+        "temp": 2.4
+      }
     },
     {
       "date": "2026-12-31",
