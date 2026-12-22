@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T21:31:28.871552",
+  "last_updated": "2026-12-22T03:07:32.176001",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1276,11 +1276,7 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "260562",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.4
-      }
+      "weather": null
     },
     {
       "date": "2026-12-21",
@@ -1292,11 +1288,7 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "281528",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.3
-      }
+      "weather": null
     },
     {
       "date": "2026-12-22",
@@ -1311,7 +1303,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 2.9
+        "temp": 2.5
       }
     },
     {
@@ -1327,7 +1319,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 7.7
+        "temp": 8.0
       }
     },
     {
@@ -1343,7 +1335,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 7.9
+        "temp": 8.1
       }
     },
     {
@@ -1359,7 +1351,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 7.8
+        "temp": 8.0
       }
     },
     {
@@ -1375,7 +1367,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 5.3
+        "temp": 5.6
       }
     },
     {
@@ -1388,7 +1380,11 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "281528",
-      "weather": null
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 6.3
+      }
     },
     {
       "date": "2026-12-29",
