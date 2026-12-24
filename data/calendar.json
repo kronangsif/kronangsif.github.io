@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T15:30:46.033063",
+  "last_updated": "2026-12-24T21:08:37.097528",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1315,9 +1315,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 7.7
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 7.1
       }
     },
     {
@@ -1333,7 +1333,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 7.8
+        "temp": 7.4
       }
     },
     {
@@ -1349,7 +1349,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 8.0
+        "temp": 7.6
       }
     },
     {
@@ -1363,9 +1363,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☀️",
-        "desc": "Klar himmel",
-        "temp": 5.6
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": 5.4
       }
     },
     {
@@ -1379,9 +1379,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.4
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": 3.5
       }
     },
     {
@@ -1395,9 +1395,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 2.6
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 2.4
       }
     },
     {
