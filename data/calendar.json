@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:11:41.282101",
+  "last_updated": "2026-12-25T22:36:05.736330",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1317,23 +1317,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 7.5
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "time": "12:00",
-      "end_time": "13:30",
-      "team": "Herrar",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Björkängshallen",
-      "lockerooms": null,
-      "team_id": "38937",
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 7.4
+        "temp": 7.6
       }
     },
     {
@@ -1369,6 +1353,22 @@
       }
     },
     {
+      "date": "2026-12-27",
+      "time": "14:00",
+      "end_time": "16:00",
+      "team": "Herrar",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Fredriksborgshallen",
+      "lockerooms": null,
+      "team_id": "38937",
+      "weather": {
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 6.0
+      }
+    },
+    {
       "date": "2026-12-29",
       "time": "08:00",
       "end_time": "17:00",
@@ -1379,9 +1379,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.8
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": 3.5
       }
     },
     {
@@ -1395,9 +1395,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 2.8
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 1.8
       }
     },
     {
@@ -1413,7 +1413,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 1.9
+        "temp": 2.3
       }
     }
   ],
