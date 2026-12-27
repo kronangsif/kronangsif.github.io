@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T19:29:09.193372",
+  "last_updated": "2026-12-27T23:33:53.747336",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1338,11 +1338,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 6.0
-      }
+      "weather": null
     },
     {
       "date": "2026-12-27",
@@ -1354,11 +1350,7 @@
       "location": "Fredriksborgshallen",
       "lockerooms": null,
       "team_id": "38937",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 5.9
-      }
+      "weather": null
     },
     {
       "date": "2026-12-29",
@@ -1373,7 +1365,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 6.0
+        "temp": 5.7
       }
     },
     {
@@ -1387,9 +1379,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 5.3
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 4.7
       }
     },
     {
