@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T14:17:44.583312",
+  "last_updated": "2026-12-27T19:29:09.193372",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1362,7 +1362,7 @@
     },
     {
       "date": "2026-12-29",
-      "time": "08:00",
+      "time": "09:15",
       "end_time": "17:00",
       "team": "P2009-2010",
       "type": "Övrigt",
@@ -1373,7 +1373,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 5.7
+        "temp": 6.0
       }
     },
     {
@@ -1389,7 +1389,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 5.4
+        "temp": 5.3
       }
     },
     {
@@ -1403,9 +1403,9 @@
       "lockerooms": null,
       "team_id": "181941",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 2.0
+        "icon": "🌨️",
+        "desc": "Snöbyar",
+        "temp": 2.3
       }
     }
   ],
