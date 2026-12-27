@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T20:40:42.398895",
+  "last_updated": "2026-12-27T00:26:16.023609",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -8,6 +8,32 @@
   "year": 2026,
   "activity_count": 98,
   "activities": [
+    {
+      "date": "2027-01-17",
+      "day": "17",
+      "weekday": "",
+      "time": "10:20",
+      "end_time": "",
+      "team": "Kronängs IF",
+      "team_id": "364396",
+      "type": "Match",
+      "description": "Deportivo Götene CF borta",
+      "venue": "Åse-Vistehallen, Grästorp",
+      "calendar_venue": "",
+      "location": "Åse-Vistehallen, Grästorp Sportgolv",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/12968.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "referees": [],
+      "fogis_game_id": 6931418,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
     {
       "date": "2027-01-17",
       "day": "17",
@@ -29,32 +55,6 @@
         "Bengt Gustafsson"
       ],
       "fogis_game_id": 6920817,
-      "fogis_status": {
-        "postponed": false,
-        "abandoned": false,
-        "canceled": false,
-        "finished": false
-      },
-      "weather": null
-    },
-    {
-      "date": "2027-01-17",
-      "day": "17",
-      "weekday": "",
-      "time": "10:20",
-      "end_time": "",
-      "team": "Kronängs IF",
-      "team_id": "364396",
-      "type": "Match",
-      "description": "Deportivo Götene CF borta",
-      "venue": "Åse-Vistehallen, Grästorp",
-      "calendar_venue": "",
-      "location": "Åse-Vistehallen, Grästorp Sportgolv",
-      "lockerooms": null,
-      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/12968.png",
-      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
-      "referees": [],
-      "fogis_game_id": 6931418,
       "fogis_status": {
         "postponed": false,
         "abandoned": false,
@@ -1314,11 +1314,7 @@
       "location": "Lyckehallen, Kinna",
       "lockerooms": null,
       "team_id": "224798",
-      "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 7.9
-      }
+      "weather": null
     },
     {
       "date": "2026-12-26",
@@ -1330,11 +1326,7 @@
       "location": "Björkängshallen",
       "lockerooms": null,
       "team_id": "52695",
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Dis",
-        "temp": 7.9
-      }
+      "weather": null
     },
     {
       "date": "2026-12-27",
@@ -1365,7 +1357,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 5.9
+        "temp": 6.0
       }
     },
     {
@@ -1397,7 +1389,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 3.6
+        "temp": 2.8
       }
     },
     {
@@ -1411,9 +1403,9 @@
       "lockerooms": null,
       "team_id": "181941",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 3.0
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 2.7
       }
     }
   ],
