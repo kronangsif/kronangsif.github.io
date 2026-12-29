@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T15:53:41.729155",
+  "last_updated": "2026-12-29T00:32:08.733555",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -8,32 +8,6 @@
   "year": 2026,
   "activity_count": 100,
   "activities": [
-    {
-      "date": "2027-01-17",
-      "day": "17",
-      "weekday": "",
-      "time": "10:20",
-      "end_time": "",
-      "team": "Kronängs IF",
-      "team_id": "364396",
-      "type": "Match",
-      "description": "Deportivo Götene CF borta",
-      "venue": "Åse-Vistehallen, Grästorp",
-      "calendar_venue": "",
-      "location": "Åse-Vistehallen, Grästorp Sportgolv",
-      "lockerooms": null,
-      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/12968.png",
-      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
-      "referees": [],
-      "fogis_game_id": 6931418,
-      "fogis_status": {
-        "postponed": false,
-        "abandoned": false,
-        "canceled": false,
-        "finished": false
-      },
-      "weather": null
-    },
     {
       "date": "2027-01-17",
       "day": "17",
@@ -55,6 +29,32 @@
         "Bengt Gustafsson"
       ],
       "fogis_game_id": 6920817,
+      "fogis_status": {
+        "postponed": false,
+        "abandoned": false,
+        "canceled": false,
+        "finished": false
+      },
+      "weather": null
+    },
+    {
+      "date": "2027-01-17",
+      "day": "17",
+      "weekday": "",
+      "time": "10:20",
+      "end_time": "",
+      "team": "Kronängs IF",
+      "team_id": "364396",
+      "type": "Match",
+      "description": "Deportivo Götene CF borta",
+      "venue": "Åse-Vistehallen, Grästorp",
+      "calendar_venue": "",
+      "location": "Åse-Vistehallen, Grästorp Sportgolv",
+      "lockerooms": null,
+      "home_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/12968.png",
+      "away_logo_url": "https://staticcdn.svenskfotboll.se/img/teams/8688.png",
+      "referees": [],
+      "fogis_game_id": 6931418,
       "fogis_status": {
         "postponed": false,
         "abandoned": false,
@@ -1363,9 +1363,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": 5.5
+        "icon": "🌧️",
+        "desc": "Dis",
+        "temp": 5.3
       }
     },
     {
@@ -1381,7 +1381,7 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Dis",
-        "temp": 5.2
+        "temp": 4.8
       }
     },
     {
@@ -1395,9 +1395,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.6
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": 4.4
       }
     },
     {
@@ -1412,8 +1412,8 @@
       "team_id": "38937",
       "weather": {
         "icon": "🌧️",
-        "desc": "Regn",
-        "temp": 5.0
+        "desc": "Dis",
+        "temp": 4.6
       }
     },
     {
@@ -1427,9 +1427,9 @@
       "lockerooms": null,
       "team_id": "181941",
       "weather": {
-        "icon": "❄️",
-        "desc": "Snö",
-        "temp": 1.7
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 2.8
       }
     }
   ],
