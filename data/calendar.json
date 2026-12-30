@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30T03:18:33.675923",
+  "last_updated": "2026-12-30T11:38:11.634041",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
   ],
   "month": 12,
   "year": 2026,
-  "activity_count": 112,
+  "activity_count": 121,
   "activities": [
     {
       "date": "2027-01-17",
@@ -396,12 +396,36 @@
       "date": "2026-12-01",
       "time": "17:00",
       "end_time": "18:00",
-      "team": "F2015-2016",
+      "team": "Fotbollsskolan födda 2019",
       "type": "Träning",
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "520574",
+      "team_id": null,
+      "weather": null
+    },
+    {
+      "date": "2026-12-01",
+      "time": "17:00",
+      "end_time": "18:00",
+      "team": "Fotbollsskolan födda 2020",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kronängs Arena",
+      "lockerooms": null,
+      "team_id": "584817",
+      "weather": null
+    },
+    {
+      "date": "2026-12-01",
+      "time": "17:00",
+      "end_time": "18:00",
+      "team": "Fotbollsskolan födda 2021",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kronängs Arena",
+      "lockerooms": null,
+      "team_id": "621421",
       "weather": null
     },
     {
@@ -434,7 +458,7 @@
       "end_time": "19:00",
       "team": "P2014",
       "type": "Träning",
-      "description": "INSTÄLLD Träning utomhus A-plan",
+      "description": "TRÄNING",
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "324331",
@@ -498,18 +522,6 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "52695",
-      "weather": null
-    },
-    {
-      "date": "2026-12-03",
-      "time": "17:00",
-      "end_time": "18:00",
-      "team": "F2015-2016",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kronängs Arena",
-      "lockerooms": null,
-      "team_id": "520574",
       "weather": null
     },
     {
@@ -651,6 +663,18 @@
       "team": "Fotbollsskolan födda 2019",
       "type": "Träning",
       "description": "Träning",
+      "location": "Kronängs Arena",
+      "lockerooms": null,
+      "team_id": null,
+      "weather": null
+    },
+    {
+      "date": "2026-12-06",
+      "time": "09:00",
+      "end_time": "10:00",
+      "team": "Fotbollsskolan födda 2019",
+      "type": "Träning",
+      "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
       "team_id": null,
@@ -660,7 +684,7 @@
       "date": "2026-12-06",
       "time": "10:00",
       "end_time": "11:00",
-      "team": "Fotbollsskolan födda 2017",
+      "team": "Pojkar födda 2017",
       "type": "Träning",
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
@@ -690,6 +714,18 @@
       "location": "Fredriksborgshallen",
       "lockerooms": null,
       "team_id": "324331",
+      "weather": null
+    },
+    {
+      "date": "2026-12-06",
+      "time": "11:00",
+      "end_time": "12:00",
+      "team": "Fotbollsskolan födda 2020",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kristinebergskolan",
+      "lockerooms": null,
+      "team_id": "584817",
       "weather": null
     },
     {
@@ -744,7 +780,7 @@
       "date": "2026-12-07",
       "time": "17:30",
       "end_time": "19:00",
-      "team": "Fotbollsskolan födda 2017",
+      "team": "Pojkar födda 2017",
       "type": "Träning",
       "description": "Träning utomhus",
       "location": "Kronängs Arena A-plan",
@@ -762,6 +798,18 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "281528",
+      "weather": null
+    },
+    {
+      "date": "2026-12-07",
+      "time": "19:00",
+      "end_time": "20:00",
+      "team": "Herrar",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kronängs Arena",
+      "lockerooms": null,
+      "team_id": "38937",
       "weather": null
     },
     {
@@ -786,18 +834,6 @@
       "location": "Kronängs Arena",
       "lockerooms": null,
       "team_id": "260562",
-      "weather": null
-    },
-    {
-      "date": "2026-12-08",
-      "time": "17:00",
-      "end_time": "18:00",
-      "team": "F2015-2016",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kronängs Arena",
-      "lockerooms": null,
-      "team_id": "520574",
       "weather": null
     },
     {
@@ -886,18 +922,6 @@
     },
     {
       "date": "2026-12-10",
-      "time": "17:00",
-      "end_time": "18:00",
-      "team": "F2015-2016",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kronängs Arena",
-      "lockerooms": null,
-      "team_id": "520574",
-      "weather": null
-    },
-    {
-      "date": "2026-12-10",
       "time": "17:20",
       "end_time": "19:00",
       "team": "P2015",
@@ -918,6 +942,18 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "324307",
+      "weather": null
+    },
+    {
+      "date": "2026-12-11",
+      "time": "17:00",
+      "end_time": "19:00",
+      "team": "Herrar",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Almåshallen",
+      "lockerooms": null,
+      "team_id": "38937",
       "weather": null
     },
     {
@@ -1011,6 +1047,18 @@
       "team": "Fotbollsskolan födda 2019",
       "type": "Träning",
       "description": "Träning",
+      "location": "Kronängs Arena",
+      "lockerooms": null,
+      "team_id": null,
+      "weather": null
+    },
+    {
+      "date": "2026-12-13",
+      "time": "09:00",
+      "end_time": "10:00",
+      "team": "Fotbollsskolan födda 2019",
+      "type": "Träning",
+      "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
       "team_id": null,
@@ -1020,7 +1068,7 @@
       "date": "2026-12-13",
       "time": "10:00",
       "end_time": "11:00",
-      "team": "Fotbollsskolan födda 2017",
+      "team": "Pojkar födda 2017",
       "type": "Träning",
       "description": "Träning inomhus",
       "location": "Fredriksborgshallen",
@@ -1050,6 +1098,18 @@
       "location": "Fredriksborgshallen",
       "lockerooms": null,
       "team_id": "324331",
+      "weather": null
+    },
+    {
+      "date": "2026-12-13",
+      "time": "11:00",
+      "end_time": "12:00",
+      "team": "Fotbollsskolan födda 2020",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kristinebergskolan",
+      "lockerooms": null,
+      "team_id": "584817",
       "weather": null
     },
     {
@@ -1125,15 +1185,15 @@
       "weather": null
     },
     {
-      "date": "2026-12-15",
-      "time": "17:00",
-      "end_time": "18:00",
-      "team": "F2015-2016",
+      "date": "2026-12-14",
+      "time": "19:00",
+      "end_time": "20:00",
+      "team": "Herrar",
       "type": "Träning",
       "description": "Träning",
       "location": "Kronängs Arena",
       "lockerooms": null,
-      "team_id": "520574",
+      "team_id": "38937",
       "weather": null
     },
     {
@@ -1182,18 +1242,6 @@
       "location": "Kronängs Arena A-plan",
       "lockerooms": null,
       "team_id": "324307",
-      "weather": null
-    },
-    {
-      "date": "2026-12-17",
-      "time": "17:00",
-      "end_time": "18:00",
-      "team": "F2015-2016",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kronängs Arena",
-      "lockerooms": null,
-      "team_id": "520574",
       "weather": null
     },
     {
@@ -1311,6 +1359,18 @@
       "team": "Fotbollsskolan födda 2019",
       "type": "Träning",
       "description": "Träning",
+      "location": "Kronängs Arena",
+      "lockerooms": null,
+      "team_id": null,
+      "weather": null
+    },
+    {
+      "date": "2026-12-20",
+      "time": "09:00",
+      "end_time": "10:00",
+      "team": "Fotbollsskolan födda 2019",
+      "type": "Träning",
+      "description": "Träning",
       "location": "Fredriksborgshallen",
       "lockerooms": null,
       "team_id": null,
@@ -1320,7 +1380,7 @@
       "date": "2026-12-20",
       "time": "10:00",
       "end_time": "11:00",
-      "team": "Fotbollsskolan födda 2017",
+      "team": "Pojkar födda 2017",
       "type": "Träning",
       "description": "Träning inomhus SISTA TRÄNINGEN 2026",
       "location": "Fredriksborgshallen",
@@ -1350,6 +1410,30 @@
       "location": "Fredriksborgshallen",
       "lockerooms": null,
       "team_id": "324331",
+      "weather": null
+    },
+    {
+      "date": "2026-12-20",
+      "time": "11:00",
+      "end_time": "12:00",
+      "team": "Fotbollsskolan födda 2020",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kristinebergskolan",
+      "lockerooms": null,
+      "team_id": "584817",
+      "weather": null
+    },
+    {
+      "date": "2026-12-20",
+      "time": "11:00",
+      "end_time": "12:00",
+      "team": "Fotbollsskolan födda 2021",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kristinebergskolan",
+      "lockerooms": null,
+      "team_id": "621421",
       "weather": null
     },
     {
@@ -1474,6 +1558,42 @@
     },
     {
       "date": "2026-12-27",
+      "time": "09:00",
+      "end_time": "10:00",
+      "team": "Fotbollsskolan födda 2019",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kristinebergskolan",
+      "lockerooms": null,
+      "team_id": null,
+      "weather": null
+    },
+    {
+      "date": "2026-12-27",
+      "time": "11:00",
+      "end_time": "12:00",
+      "team": "Fotbollsskolan födda 2020",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kristinebergskolan",
+      "lockerooms": null,
+      "team_id": "584817",
+      "weather": null
+    },
+    {
+      "date": "2026-12-27",
+      "time": "11:00",
+      "end_time": "12:00",
+      "team": "Fotbollsskolan födda 2021",
+      "type": "Träning",
+      "description": "Träning",
+      "location": "Kristinebergskolan",
+      "lockerooms": null,
+      "team_id": "621421",
+      "weather": null
+    },
+    {
+      "date": "2026-12-27",
       "time": "13:00",
       "end_time": "14:30",
       "team": "P2009-2010",
@@ -1521,18 +1641,6 @@
       "weather": null
     },
     {
-      "date": "2026-12-29",
-      "time": "19:00",
-      "end_time": "20:45",
-      "team": "P2009-2010",
-      "type": "Träning",
-      "description": "Träning",
-      "location": "Kristinebergshallen",
-      "lockerooms": null,
-      "team_id": "224798",
-      "weather": null
-    },
-    {
       "date": "2026-12-30",
       "time": "19:00",
       "end_time": "20:00",
@@ -1543,9 +1651,9 @@
       "lockerooms": null,
       "team_id": "38937",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 4.8
+        "icon": "🌧️",
+        "desc": "Regn",
+        "temp": 4.9
       }
     },
     {
@@ -1561,7 +1669,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.2
+        "temp": 3.0
       }
     }
   ],
