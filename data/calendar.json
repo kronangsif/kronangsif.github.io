@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T07:46:30.131122",
+  "last_updated": "2026-12-31T16:05:18.347075",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -1665,7 +1665,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 3.9
+        "temp": 3.8
       }
     }
   ],
