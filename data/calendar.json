@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T08:53:13.174969",
+  "last_updated": "2027-01-02T16:01:08.128712",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -383,7 +383,7 @@
     {
       "date": "2027-01-02",
       "time": "10:30",
-      "end_time": "13:00",
+      "end_time": "12:00",
       "team": "P2011",
       "type": "Träning",
       "description": "Träning inomhus",
@@ -409,7 +409,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 1.8
+        "temp": 1.7
       }
     },
     {
@@ -425,7 +425,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.7
+        "temp": 1.0
       }
     },
     {
@@ -441,7 +441,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.9
+        "temp": 1.2
       }
     },
     {
@@ -457,7 +457,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 1.1
+        "temp": 1.3
       }
     },
     {
@@ -471,9 +471,9 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -2.3
+        "icon": "⛅",
+        "desc": "Delvis molnigt",
+        "temp": 0.7
       }
     },
     {
@@ -489,7 +489,7 @@
       "weather": {
         "icon": "🌫️",
         "desc": "Dimma",
-        "temp": -3.6
+        "temp": -1.7
       }
     },
     {
