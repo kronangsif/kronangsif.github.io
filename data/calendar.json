@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T20:42:54.283964",
+  "last_updated": "2027-01-02T01:51:06.417957",
   "source": [
     "https://api-fogis-association.azure-api.net/club/upcoming-games",
     "team calendars"
@@ -393,7 +393,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.9
+        "temp": 1.0
       }
     },
     {
@@ -409,7 +409,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 1.7
+        "temp": 1.4
       }
     },
     {
@@ -425,7 +425,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.3
+        "temp": 0.7
       }
     },
     {
@@ -441,7 +441,7 @@
       "weather": {
         "icon": "☁️",
         "desc": "Molnigt",
-        "temp": 0.6
+        "temp": 1.0
       }
     },
     {
@@ -455,9 +455,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "⛅",
-        "desc": "Delvis molnigt",
-        "temp": 0.9
+        "icon": "☁️",
+        "desc": "Molnigt",
+        "temp": 1.2
       }
     },
     {
@@ -471,9 +471,9 @@
       "lockerooms": null,
       "team_id": "260562",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": 0.2
+        "icon": "🌤️",
+        "desc": "Mestadels klart",
+        "temp": -2.2
       }
     },
     {
@@ -487,9 +487,9 @@
       "lockerooms": null,
       "team_id": "224798",
       "weather": {
-        "icon": "☁️",
-        "desc": "Molnigt",
-        "temp": -0.4
+        "icon": "🌫️",
+        "desc": "Dimma",
+        "temp": -2.6
       }
     },
     {
